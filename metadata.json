@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Portrait Artist",
+  "description": "An application that transforms an uploaded photo into a high-resolution, black and white artistic portrait using AI, inspired by classic studio photography.",
+  "requestFramePermissions": []
+}
